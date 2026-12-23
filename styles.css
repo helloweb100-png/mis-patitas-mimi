@@ -377,6 +377,8 @@ section{position:relative}
 .datos-lista svg{width:44px;height:44px;padding:11px;border-radius:50%;background:rgba(255,255,255,.14);color:var(--amarillo);flex:none}
 .datos-lista strong{display:block;font-family:var(--f-tit);font-size:1.15rem}
 .datos-lista span{color:rgba(255,255,255,.88)}
+.datos-lista a,.pie-con a{text-decoration:underline;text-underline-offset:3px}
+.datos-lista a:hover,.pie-con a:hover{color:var(--amarillo-claro)}
 .mapa-marco{width:100%;border:4px solid var(--amarillo);border-radius:28px;overflow:hidden;height:260px;background:var(--azul-profundo)}
 .mapa-marco iframe{width:100%;height:100%;border:0}
 .sin-wa [data-solo-wa]{display:none}
